@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#194f40">
+<meta name="description" content="Готовься к ЦЭ по белорусскому языку в своём темпе: понятная теория, тематические задания и личный план подготовки.">
+<title>мова — подготовка к ЦЭ по белорусскому языку</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f3;--white:#fff;--ink:#233d34;--text:#34473f;--muted:#859087;--green:#245d49;--green-dark:#184533;--mint:#e7eee1;--border:#e6e9e1;--orange:#ee9563;--soft-orange:#fff0e6;--radius:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",sans-serif;font-size:14px;line-height:1.6}
+button,input{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e5a16d;outline-offset:4px}
+button{color:inherit}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+button{border:0}
+.shell{max-width:1240px;margin:auto;padding:0 40px}
+.header{background:#fff;border-bottom:1px solid var(--border)}
+.header-row{height:88px;display:flex;align-items:center;gap:58px}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand-symbol{width:40px;height:40px;display:grid;place-items:center;background:var(--green);color:#fff;border-radius:13px}
+.brand-word{font-family:"Golos Text",sans-serif;font-size:31px;font-weight:800;letter-spacing:-1.6px;line-height:1}
+.brand-word span{color:var(--orange)}
+.brand-caption{font-size:8px;font-weight:800;letter-spacing:1.5px;color:var(--muted);margin-top:6px}
+.nav{display:flex;height:100%;align-items:stretch;gap:30px}
+.nav-link{position:relative;display:flex;align-items:center;padding:0 1px;background:none;color:#7b867f;font-size:13px;font-weight:600}
+.nav-link.active{color:var(--green)}
+.nav-link.active:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--green);border-radius:4px 4px 0 0}
+.header-end{margin-left:auto;display:flex;gap:20px;align-items:center}
+.exam-tag{font-size:11px;color:#7e897f;white-space:nowrap}
+.exam-tag span{color:var(--green);font-weight:800}
+.profile{background:transparent;display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;padding:6px 0}
+.avatar{display:grid;place-items:center;background:#eee8db;border:3px solid #fff;outline:1px solid #ebece5;color:#7a6e53;width:36px;height:36px;border-radius:50%;font-size:12px}
+.main{padding-top:34px;padding-bottom:40px}
+.greeting-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;gap:20px}
+.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:1.7px;font-weight:800;color:var(--muted);margin:0 0 7px}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:"Golos Text",sans-serif;color:var(--ink);font-size:28px;font-weight:600;letter-spacing:-1px;margin-bottom:4px}
+.subtle{font-size:12px;color:var(--muted);margin-bottom:0}
+.streak{display:flex;align-items:center;gap:11px;border:1px solid var(--border);border-radius:13px;background:#fff;padding:10px 15px}
+.streak-icon{color:#db8953;background:var(--soft-orange);width:33px;height:33px;border-radius:11px;display:grid;place-items:center}
+.streak strong{font-size:12px;display:block;line-height:1.5}
+.streak small{display:block;font-size:10px;color:var(--muted)}
+.top-grid{display:grid;grid-template-columns:minmax(0,1fr) 308px;gap:22px;margin-bottom:34px}
+.hero{border-radius:var(--radius);position:relative;min-height:306px;background:#e5eddd;overflow:hidden;display:flex;align-items:center;padding:31px 34px}
+.hero-content{position:relative;z-index:1;max-width:350px}
+.hero-label{display:inline-flex;align-items:center;gap:7px;background:#f7faf1b8;border:1px solid #d6e0cc;border-radius:20px;padding:5px 10px;font-size:9px;letter-spacing:.65px;text-transform:uppercase;font-weight:800;color:#637b50;margin-bottom:17px}
+.hero-label i{width:5px;height:5px;border-radius:50%;background:#6e8c51}
+.hero h2{font-family:"Golos Text",sans-serif;line-height:1.18;font-size:36px;letter-spacing:-1.5px;font-weight:600;color:#254a35;margin-bottom:13px}
+.hero h2 em{font-family:Georgia,serif;font-weight:400}
+.hero p{color:#71806b;font-size:12px;max-width:270px;line-height:1.8;margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:10px;padding:12px 17px;font-size:11px;font-weight:700;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-dark)}
+.btn .icon{width:16px;height:16px}
+.btn-white{background:#fff;border:1px solid var(--border)}
+.btn-light{background:#eef2eb;color:var(--green)}
+.hero-art{position:absolute;width:275px;height:280px;right:0;bottom:4px;pointer-events:none}
+.progress-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:23px 23px 19px}
+.card-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-heading h2{font-size:14px;font-weight:800;margin:0;letter-spacing:-.2px}
+.round-icon{width:27px;height:27px;background:#f5f6f2;display:grid;place-items:center;border-radius:50%;color:#9aa295}
+.round-icon .icon{width:14px;height:14px}
+.progress-ring{position:relative;width:152px;height:152px;margin:16px auto 10px}
+.progress-ring svg{transform:rotate(-90deg)}
+.ring-track{fill:none;stroke:#edf1e9;stroke-width:10}
+.ring-value{fill:none;stroke:#799664;stroke-width:10;stroke-linecap:round;stroke-dasharray:414.69;stroke-dashoffset:414.69;transition:stroke-dashoffset .8s ease}
+.ring-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ring-label strong{font-family:"Golos Text";font-size:34px;line-height:1.3;letter-spacing:-1.5px;font-weight:500}
+.ring-label span{font-size:10px;color:var(--muted)}
+.progress-stats{display:flex;justify-content:space-around;text-align:center;border-top:1px solid #f0f1ec;padding-top:13px}
+.progress-stats strong{display:block;font-size:16px;color:var(--ink);font-weight:800;line-height:1.5}
+.progress-stats span{font-size:9px;color:var(--muted)}
+.content-grid{display:grid;grid-template-columns:minmax(0,1fr) 308px;gap:26px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:17px}
+.section-heading h2{font-family:"Golos Text";font-size:20px;font-weight:600;letter-spacing:-.5px;margin:0;color:var(--ink)}
+.text-link{display:flex;align-items:center;gap:7px;color:#6e806d;background:transparent;padding:0;font-size:10px;font-weight:700;white-space:nowrap}
+.text-link .icon{width:14px;height:14px}
+.topics-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.topic-card{background:#fff;padding:20px;border:1px solid var(--border);border-radius:17px;transition:transform .2s,box-shadow .2s;cursor:pointer;position:relative;text-align:left;width:100%}
+.topic-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px #203b3210}
+.topic-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.topic-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;font-family:Georgia,serif;font-weight:600;font-size:21px}
+.topic-icon.sage{background:#eef2e5;color:#7a8f5e}
+.topic-icon.peach{background:#fbede3;color:#c68c68}
+.topic-icon.lilac{background:#f1edf6;color:#9b85b2}
+.topic-icon.blue{background:#eaf0f4;color:#7797aa}
+.topic-count{font-size:9px;color:#929a91;background:#f7f8f5;border-radius:20px;padding:3px 8px}
+.topic-card h3{font-size:14px;font-weight:800;line-height:1.5;margin-bottom:5px;letter-spacing:-.2px}
+.topic-card p{font-size:10px;color:var(--muted);line-height:1.7;min-height:32px;margin-bottom:17px}
+.topic-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.topic-state{color:#8b9688;font-size:9px}
+.topic-state.done{color:var(--green);font-weight:700}
+.arrow-circle{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#f4f6f0;color:#7d8b74}
+.arrow-circle .icon{height:13px;width:13px}
+.mini-progress{height:3px;background:#f0f2ec;border-radius:4px;margin-top:12px;overflow:hidden}
+.mini-progress span{display:block;height:100%;background:#98ab7c;width:0;transition:width .5s}
+.practice-banner{background:#f0e9dd;border:1px solid #eae2d5;border-radius:17px;padding:21px;display:flex;align-items:center;gap:18px;margin-top:19px}
+.banner-icon{width:45px;height:45px;border-radius:13px;background:#fbf5e9;color:#aa8a56;display:grid;place-items:center;flex-shrink:0}
+.practice-banner h3{font-size:13px;margin-bottom:3px;font-weight:800}
+.practice-banner p{font-size:10px;color:#958976;margin-bottom:0}
+.practice-banner .btn{margin-left:auto;white-space:nowrap;background:#fffaf1;color:#82704c;border:1px solid #e9dfcd;font-size:10px;padding:10px 14px}
+.plan-card{background:#fff;border:1px solid var(--border);border-radius:19px;padding:22px;margin-bottom:20px}
+.plan-card h2{font-size:14px;font-weight:800;margin:0}
+.week{display:flex;justify-content:space-between;margin-top:20px;margin-bottom:20px}
+.day{text-align:center;font-size:9px;color:#9ba197}
+.day span{display:grid;place-items:center;margin-top:7px;border-radius:50%;width:27px;height:27px;color:#818f79;background:#f2f5ee;font-size:10px}
+.day.today{color:var(--green);font-weight:800}
+.day.today span{background:var(--green);color:#fff}
+.day.completed span{background:#e5eddc;color:#64804c}
+.plan-tasks{border-top:1px solid #f0f1eb;padding-top:17px}
+.task{display:flex;align-items:flex-start;gap:10px;margin-bottom:17px}
+.task:last-child{margin-bottom:0}
+.task input{appearance:none;-webkit-appearance:none;width:16px;height:16px;border:1.5px solid #dce2d6;border-radius:5px;flex-shrink:0;margin:3px 0 0;cursor:pointer;display:grid;place-items:center;background:white}
+.task input:checked{background:var(--green);border-color:var(--green)}
+.task input:checked:after{content:"✓";color:#fff;font-size:10px}
+.task label{cursor:pointer;flex:1}
+.task label strong{font-size:10px;display:block;font-weight:700;line-height:1.8}
+.task label small{font-size:9px;color:var(--muted)}
+.task input:checked+label strong{text-decoration:line-through;color:var(--muted)}
+.tip{position:relative;border:1px solid #e5e9df;background:#edf1e7;border-radius:18px;padding:21px 22px;overflow:hidden}
+.tip-title{display:flex;align-items:center;gap:8px;color:#7d8b69;font-size:9px;letter-spacing:1.2px;font-weight:800;text-transform:uppercase;margin-bottom:12px}
+.tip-title .icon{width:16px;height:16px}
+.tip h3{font-family:Georgia,serif;font-size:21px;font-weight:400;color:#4e6843;margin-bottom:7px;line-height:1.4}
+.tip p{font-size:10px;color:#85917b;line-height:1.8;margin-bottom:12px;max-width:220px}
+.tip .text-link{font-size:10px;color:#5c744c}
+.footer{border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:34px;padding-top:20px;color:#9aa194;font-size:9px}
+.footer-brand{font-family:"Golos Text";font-size:16px;font-weight:800;letter-spacing:-.6px;color:#8c9885;margin-right:12px}
+.footer-left{display:flex;align-items:center;gap:5px}
+.footer-right{display:flex;align-items:center;gap:6px}
+.footer-right .icon{width:12px;height:12px;color:#a4ad99}
+.view{display:none}
+.view.active{display:block;animation:appear .35s ease}
+@keyframes appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.page-header{margin-bottom:25px}
+.page-header h1{margin-bottom:8px}
+.page-header p{font-size:13px;color:var(--muted)}
+.filter-bar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.filter-btn{font-size:11px;font-weight:600;padding:9px 15px;background:#fff;border:1px solid var(--border);border-radius:30px}
+.filter-btn.active{background:var(--green);border-color:var(--green);color:white}
+.all-topics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.test-grid,.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.test-card,.resource-card{background:#fff;border:1px solid var(--border);border-radius:20px;padding:27px;display:flex;align-items:flex-start;flex-direction:column}
+.test-card .topic-icon,.resource-card .topic-icon{margin-bottom:23px}
+.test-card h2,.resource-card h2{font-size:17px;line-height:1.5;margin-bottom:9px}
+.test-card p,.resource-card p{font-size:12px;color:var(--muted);margin-bottom:23px}
+.test-card .btn,.resource-card .btn{margin-top:auto}
+.small-tag{font-size:9px;border-radius:20px;background:#eff3e8;padding:4px 9px;color:#71875f;margin-bottom:12px}
+.info-note{background:#eaf0e3;border-radius:16px;color:#6f8062;font-size:12px;padding:20px;margin-top:22px;display:flex;gap:12px;align-items:center}
+.modal-backdrop{position:fixed;inset:0;background:#152c2580;z-index:100;backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:24px}
+.modal-backdrop.open{display:flex}
+.modal{background:#fff;width:100%;max-width:610px;max-height:90dvh;overflow-y:auto;border-radius:24px;padding:32px;position:relative;box-shadow:0 25px 100px #142b2533;animation:appear .2s ease}
+.modal-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:31px;height:31px;background:#f1f3ee;border-radius:50%;color:#7b8875}
+.modal-close .icon{width:15px;height:15px}
+.modal h2{font-family:"Golos Text";font-size:25px;font-weight:600;line-height:1.3;letter-spacing:-.6px;padding-right:30px;color:var(--ink);margin-bottom:15px}
+.modal .lead{font-size:13px;color:#83907d;margin-bottom:22px}
+.quiz-top{display:flex;justify-content:space-between;align-items:center;margin:8px 35px 12px 0;font-size:10px;color:var(--muted)}
+.quiz-track{height:5px;background:#eff2eb;border-radius:10px;margin-bottom:25px;overflow:hidden}
+.quiz-track span{height:100%;display:block;background:#8da778;transition:width .3s}
+.quiz-question{font-size:19px!important;margin-bottom:20px!important;line-height:1.6!important}
+.answers{display:grid;gap:10px;margin-bottom:20px}
+.answer{border:1px solid var(--border);background:#fff;text-align:left;display:flex;align-items:center;gap:12px;border-radius:12px;padding:12px 15px;font-size:14px;transition:background .2s,border .2s}
+.answer:hover:not(:disabled){background:#f5f7f1;border-color:#a3b48c}
+.answer-letter{width:25px;height:25px;border:1px solid #e5e8df;background:#f8f9f6;color:#87917d;border-radius:7px;display:grid;place-items:center;font-size:10px;flex-shrink:0}
+.answer.correct{background:#edf5e9;border-color:#8cad78;color:#3b6130}
+.answer.wrong{background:#fff0eb;border-color:#e2a48f;color:#a05840}
+.answer:disabled{cursor:default;opacity:1}
+.feedback{font-size:12px;line-height:1.8;border-radius:12px;padding:14px 16px;background:#f2f5ed;margin-bottom:20px}
+.quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.quiz-actions small{font-size:10px;color:var(--muted)}
+.result{text-align:center;padding-top:12px}
+.result-symbol{font-size:39px;width:90px;height:90px;display:grid;place-items:center;background:#edf2e5;border-radius:50%;margin:0 auto 20px}
+.result h2{padding:0}
+.result-score{font-size:48px;color:var(--green);font-weight:800;letter-spacing:-2px;line-height:1.4}
+.result p{font-size:13px;color:var(--muted)}
+.result .btn{margin:8px 4px}
+.lesson-content{font-size:14px;line-height:1.95;color:#5c6d59}
+.lesson-content h3{font-size:16px;color:var(--ink);margin-top:22px;margin-bottom:9px}
+.lesson-content .example{background:#f1f5eb;border-left:3px solid #99ae7f;padding:12px 16px;border-radius:0 10px 10px 0;margin:15px 0}
+.lesson-content ul{padding-left:20px}
+.lesson-actions{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.field-label{display:block;font-size:12px;font-weight:700;margin-bottom:8px}
+.text-input{width:100%;padding:12px 14px;border:1px solid #dce3d6;border-radius:10px;outline:none;margin-bottom:18px;background:#fcfdfb}
+.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:var(--green-dark);color:#fff;padding:12px 21px;border-radius:12px;font-size:12px;z-index:200;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 8px 30px #183f3929;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.empty-state{padding:45px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #dce4d3;border-radius:18px;grid-column:1/-1}
+@media(min-width:1250px){.hero-art{right:9px;width:290px}}
+@media(max-width:1090px){.header-row{gap:30px}.nav{gap:23px}.exam-tag{display:none}.top-grid,.content-grid{grid-template-columns:minmax(0,1fr) 280px}.hero{padding:28px}.hero h2{font-size:31px}.hero-art{right:-50px;opacity:.8;width:240px}.hero-content{max-width:300px}.hero p{max-width:240px}.practice-banner{gap:12px;padding:16px}.practice-banner .btn{padding:9px}.all-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.shell{padding-left:24px;padding-right:24px}.header-row{height:77px;gap:25px}.brand-word{font-size:27px}.brand-symbol{height:35px;width:35px}.brand-caption{font-size:6px}.nav{gap:19px}.nav-link{font-size:12px}.profile-name,.profile>.icon{display:none}.header-end{margin-left:auto}.top-grid,.content-grid{grid-template-columns:minmax(0,1fr) 248px;gap:17px}.hero{padding:25px;min-height:315px}.hero h2{font-size:30px}.hero-art{opacity:.2;right:-40px;bottom:-20px;width:230px}.hero-content{max-width:100%}.hero p{max-width:240px}.topics-grid{gap:11px}.topic-card{padding:15px}.topic-card h3{font-size:12px}.topic-card p{font-size:9px}.topic-top{margin-bottom:12px}.progress-card{padding:22px 15px}.plan-card{padding:19px 16px}.tip{padding:20px 17px}.section-heading h2{font-size:18px}.practice-banner{flex-wrap:wrap}.practice-banner .btn{margin-left:57px;margin-top:-3px}.test-grid,.resource-grid{grid-template-columns:1fr 1fr}.test-card,.resource-card{padding:23px}.greeting-row h1{font-size:25px}.streak{padding:8px 10px}.streak small{font-size:9px}}
+@media(max-width:620px){.shell{padding:0 20px}.header-row{height:auto;min-height:73px;flex-wrap:wrap;gap:0;justify-content:space-between;padding-top:15px}.brand{order:0;margin-bottom:15px}.header-end{order:1;margin-bottom:15px}.nav{order:2;width:100%;height:43px;justify-content:space-between;gap:0}.nav-link{font-size:12px;padding:0 8px 12px}.main{padding-top:25px;padding-bottom:25px}.greeting-row{margin-bottom:22px;align-items:flex-start}.greeting-row h1{font-size:23px}.greeting-row .subtle{font-size:10px;max-width:210px}.eyebrow{font-size:8px;margin-bottom:6px}.streak{background:none;border:none;padding:0;gap:0}.streak-icon{width:34px;height:34px}.streak>div:last-child{display:none}.top-grid,.content-grid{display:flex;flex-direction:column;gap:20px}.top-grid{margin-bottom:27px}.hero{min-height:288px;padding:27px}.hero h2{font-size:33px;max-width:300px}.hero p{max-width:230px;font-size:11px}.hero-art{opacity:.45;right:-45px;bottom:-15px;width:250px}.hero-content{max-width:100%}.hero-label{font-size:8px}.progress-card{display:grid;grid-template-columns:1fr 120px;padding:20px;align-items:center}.progress-card .card-heading{grid-column:1;align-self:end}.progress-card .round-icon{display:none}.progress-ring{grid-column:2;grid-row:1/3;width:107px;height:107px;margin:0 0 0 auto}.progress-ring>svg{width:107px;height:107px}.ring-label strong{font-size:25px}.ring-label span{font-size:8px}.progress-stats{grid-column:1;border:0;justify-content:flex-start;gap:30px;padding-top:10px;align-self:start}.progress-stats strong{font-size:18px}.content-grid{gap:25px}.topic-card{padding:17px}.topic-card h3{font-size:13px}.topic-card p{font-size:10px}.topics-grid{gap:12px}.section-heading h2{font-size:19px}.section-heading{margin-bottom:15px}.practice-banner{flex-wrap:nowrap;padding:17px;gap:12px}.practice-banner h3{font-size:12px}.practice-banner p{font-size:9px}.practice-banner .btn{font-size:0;margin:0 0 0 auto;padding:10px;gap:0}.practice-banner .btn .icon{width:17px;height:17px}.banner-icon{height:39px;width:39px;border-radius:10px}.plan-card{padding:23px}.week{justify-content:space-around}.day span{height:32px;width:32px}.task label strong{font-size:12px}.task label small{font-size:10px}.tip{padding:23px}.tip p{max-width:100%;font-size:12px}.footer{margin-top:25px;align-items:flex-start;font-size:8px}.footer-left{align-items:flex-start;flex-direction:column;gap:2px}.footer-brand{font-size:17px}.footer-right{max-width:125px;text-align:right;font-size:8px}.all-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.test-grid,.resource-grid{grid-template-columns:1fr}.page-header h1{font-size:25px}.page-header p{font-size:12px}.test-card,.resource-card{padding:24px}.modal-backdrop{padding:12px}.modal{padding:25px 21px;border-radius:20px;max-height:93dvh}.modal h2{font-size:23px}.quiz-question{font-size:17px!important}.quiz-actions small{max-width:150px}.lesson-content{font-size:13px}.info-note{align-items:flex-start;font-size:11px}.filter-btn{font-size:10px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3 5 4 3 5v14c3-2 6-1 9 1 3-2 6-3 9-1V5c-2-1-6-2-9 1Zm0 0v14"/></symbol>
+<symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 3c1 5-4 6-2 10 2-1 3-3 3-5 3 3 5 5 5 8a7 7 0 0 1-14 0c0-3 2-6 4-8 0 3 1 4 2 4"/><path d="M12 21c-4-2-3-5 0-7 3 3 4 5 0 7Z"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 4v16h16M9 15v-4m5 4V7m5 8V4"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-13 4h1m6 0h1"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M8 14a7 7 0 1 1 8 0c-1 1-1 2-1 4H9c0-2 0-3-1-4Z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3C9 2 2 8 5 16c8 4 15-2 15-13ZM4 21 15 9"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14l-1 7Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</svg>
+
+<header class="header">
+<div class="shell header-row">
+<a href="#overview" class="brand" aria-label="Мова — на главную" onclick="navigate('overview')">
+<span class="brand-symbol"><svg class="icon" style="width:25px;height:25px"><use href="#i-book"/></svg></span>
+<div><div class="brand-word">мова<span>.</span></div><div class="brand-caption">ТВОЙ ПУТЬ К ЦЭ</div></div>
+</a>
+<nav class="nav" aria-label="Основная навигация">
+<button class="nav-link active" data-view="overview" onclick="navigate('overview')">Обзор</button>
+<button class="nav-link" data-view="topics" onclick="navigate('topics')">Темы</button>
+<button class="nav-link" data-view="practice" onclick="navigate('practice')">Практика</button>
+<button class="nav-link" data-view="resources" onclick="navigate('resources')">Материалы</button>
+</nav>
+<div class="header-end">
+<div class="exam-tag">Маленькие шаги. <span>Большой результат.</span></div>
+<button class="profile" onclick="openProfile()" aria-label="Настроить профиль">
+<span class="avatar" id="avatar">Г</span><span class="profile-name" id="profile-name">Гость</span>
+<svg class="icon" style="width:13px;height:13px"><use href="#i-down"/></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main class="shell main">
+<section class="view active" id="view-overview">
+<div class="greeting-row">
+<div><p class="eyebrow">Твой личный кабинет</p><h1 id="greeting">Прывітанне! <span style="font-size:24px">☀️</span></h1><p class="subtle">Ещё один хороший день, чтобы стать увереннее в белорусском.</p></div>
+<div class="streak"><div class="streak-icon"><svg class="icon"><use href="#i-fire"/></svg></div><div><strong id="streak-label">Начнём сегодня</strong><small>Знания растут с практикой</small></div></div>
+</div>
+
+<div class="top-grid">
+<div class="hero">
+<div class="hero-content">
+<div class="hero-label"><i></i> Спокойно. Понятно. По-белорусски.</div>
+<h2>Да ЦЭ —<br>крок за <em>крокам.</em></h2>
+<p>Разбирайся в правилах, практикуйся<br>и приближайся к своему лучшему результату.</p>
+<button class="btn btn-primary" onclick="startQuiz('mixed')">Проверить свой уровень <svg class="icon"><use href="#i-arrow"/></svg></button>
+</div>
+<svg class="hero-art" viewBox="0 0 310 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<ellipse cx="180" cy="258" rx="105" ry="15" fill="#ced9c1" opacity=".6"/>
+<path d="M228 48c15 6 19 21 15 36-11-6-20-15-15-36Z" fill="#a5b48c"/>
+<path d="M245 87c-4-18 8-28 21-31 0 17-7 26-21 31Z" fill="#94a87c"/>
+<path d="m241 105 3-31" stroke="#7b9462" stroke-width="2"/>
+<path d="m52 53 4-10m-9 5 14 1m174 91 4-9m-8 4 12 2" stroke="#8c9d75" stroke-width="2" stroke-linecap="round"/>
+<path d="m73 93 5 4 6-3-2 7 4 5-7 1-4 6-3-7-6-2 6-4Z" fill="#edaf7d"/>
+<g transform="rotate(-10 164 181)">
+<path d="M61 125q50-20 103 5 47-18 97 7l-7 103q-48-25-94-8-46-25-100-9Z" fill="#2e5c45"/>
+<path d="M66 119q51-16 99 10 44-19 91 3l-7 102q-45-19-89-5-44-25-94-15Z" fill="#d8dcc4"/>
+<path d="M69 109q48-13 96 12 44-18 89 3l-8 102q-43-21-86-6-43-24-91-15Z" fill="#fff9e9"/>
+<path d="M165 121q-8 48-5 99" stroke="#e5ddc4" stroke-width="2"/>
+<path d="M82 131q30-4 64 11m-64 1q30-4 64 11m-64 1q28-3 61 10m-61 2q29-3 60 10m-60 2q24-1 47 7" stroke="#d1d0b7" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="M181 143q22-5 48 2m-49 10q24-5 48 2m-49 10q24-4 47 2m-48 10q23-3 46 3m-47 9q17-2 33 2" stroke="#d1d0b7" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="m211 124-6 56 12-7 9 10 6-57" fill="#e0a17a"/>
+</g>
+<g transform="rotate(17 118 82)"><rect x="92" y="43" width="52" height="58" rx="10" fill="#fbf7e9" stroke="#dedfc8"/><text x="118" y="83" text-anchor="middle" font-size="35" font-family="Georgia,serif" fill="#536d40">ў</text></g>
+<g transform="rotate(-9 261 209)"><rect x="252" y="166" width="9" height="80" rx="2" fill="#c78e60"/><rect x="252" y="166" width="4" height="77" fill="#e1b485"/><path d="m252 246 4.5 13 4.5-13" fill="#eed2a3"/><path d="m255 254 1.5 5 1.5-5" fill="#566346"/></g>
+<circle cx="67" cy="199" r="4" fill="#b4bf9e"/>
+<circle cx="193" cy="54" r="3" fill="#c9b390"/>
+<path d="M282 113c-11 1-10 12 1 11 9-1 9-13-1-11Z" stroke="#c1cbaa" stroke-width="2" fill="none"/>
+</svg>
+</div>
+
+<div class="progress-card">
+<div class="card-heading"><h2>Твой прогресс</h2><span class="round-icon"><svg class="icon"><use href="#i-chart"/></svg></span></div>
+<div class="progress-ring">
+<svg viewBox="0 0 152 152" width="152" height="152"><circle class="ring-track" cx="76" cy="76" r="66"/><circle class="ring-value" id="ring-value" cx="76" cy="76" r="66"/></svg>
+<div class="ring-label"><strong id="progress-percent">0%</strong><span>тем изучено</span></div>
+</div>
+<div class="progress-stats"><div><strong id="topics-stat">0 / 6</strong><span>тем пройдено</span></div><div><strong id="answers-stat">0</strong><span>заданий решено</span></div></div>
+</div>
+</div>
+
+<div class="content-grid">
+<div>
+<div class="section-heading"><h2>Разбираем по темам</h2><button class="text-link" onclick="navigate('topics')">Все темы <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+<div class="topics-grid" id="home-topics"></div>
+<div class="practice-banner">
+<div class="banner-icon"><svg class="icon" style="width:24px;height:24px"><use href="#i-edit"/></svg></div>
+<div><h3>Маленькая практика — большой шаг</h3><p>5 вопросов, чтобы закрепить знания. Попробуем?</p></div>
+<button class="btn" onclick="startQuiz('mixed')">Начать <svg class="icon"><use href="#i-arrow"/></svg></button>
+</div>
+</div>
+
+<aside>
+<div class="plan-card">
+<div class="card-heading"><h2>Твой план на сегодня</h2><svg class="icon" style="color:#99a58f;width:17px;height:17px"><use href="#i-calendar"/></svg></div>
+<div class="week" id="week"></div>
+<div class="plan-tasks">
+<div class="task"><input type="checkbox" id="task-0" onchange="saveTask(0,this.checked)"><label for="task-0"><strong>Изучить одно правило</strong><small>Теория · 5 минут</small></label></div>
+<div class="task"><input type="checkbox" id="task-1" onchange="saveTask(1,this.checked)"><label for="task-1"><strong>Решить 5 заданий</strong><small>Практика · 5 минут</small></label></div>
+<div class="task"><input type="checkbox" id="task-2" onchange="saveTask(2,this.checked)"><label for="task-2"><strong>Повторить сложные моменты</strong><small>Закрепление · 3 минуты</small></label></div>
+</div>
+</div>
+<div class="tip">
+<div class="tip-title"><svg class="icon"><use href="#i-bulb"/></svg> Моўная хвілінка</div>
+<h3 lang="be">Не «дзякую вас»,<br>а «дзякую вам».</h3>
+<p>В белорусском языке благодарят «каму?», а не «каго?». Маленькая деталь, которую легко запомнить.</p>
+<button class="text-link" onclick="openLesson('syntax')">Ещё немного о синтаксисе <svg class="icon"><use href="#i-arrow"/></svg></button>
+</div>
+</aside>
+</div>
+</section>
+
+<section class="view" id="view-topics">
+<div class="page-header"><p class="eyebrow">От простого к сложному</p><h1>Всё начинается с понимания</h1><p>Короткие конспекты, примеры и практика — в удобном для тебя порядке.</p></div>
+<div class="filter-bar" aria-label="Фильтр тем">
+<button class="filter-btn active" data-filter="all" onclick="setFilter('all')">Все темы</button>
+<button class="filter-btn" data-filter="new" onclick="setFilter('new')">Ещё не изучены</button>
+<button class="filter-btn" data-filter="done" onclick="setFilter('done')">Пройденные</button>
+</div>
+<div class="topics-grid all-topics" id="all-topics"></div>
+</section>
+
+<section class="view" id="view-practice">
+<div class="page-header"><p class="eyebrow">Знания становятся навыком</p><h1>Время попрактиковаться</h1><p>Выбери подборку. После каждого ответа разберём правило вместе.</p></div>
+<div class="test-grid">
+<article class="test-card"><div class="topic-icon sage"><svg class="icon"><use href="#i-edit"/></svg></div><span class="small-tag">Хорошее начало</span><h2>Смешанная практика</h2><p>Проверь базу: орфография, части речи и синтаксис. 5 вопросов без таймера.</p><button class="btn btn-primary" onclick="startQuiz('mixed')">Начать практику <svg class="icon"><use href="#i-arrow"/></svg></button></article>
+<article class="test-card"><div class="topic-icon peach">Ў</div><span class="small-tag">Орфография</span><h2>Буквы на своих местах</h2><p>Неслоговое «ў», аканье и яканье. 5 вопросов о правильном написании.</p><button class="btn btn-primary" onclick="startQuiz('spelling')">Решать задания <svg class="icon"><use href="#i-arrow"/></svg></button></article>
+<article class="test-card"><div class="topic-icon lilac"><svg class="icon"><use href="#i-book"/></svg></div><span class="small-tag">Грамматика</span><h2>Как устроен язык</h2><p>Части речи, словосочетания и предложения. 5 вопросов для уверенной базы.</p><button class="btn btn-primary" onclick="startQuiz('grammar')">Проверить знания <svg class="icon"><use href="#i-arrow"/></svg></button></article>
+</div>
+<div class="info-note"><svg class="icon"><use href="#i-bulb"/></svg><span>Это авторские тренировочные задания, а не официальный вариант ЦЭ. Результат помогает учиться, но не является прогнозом экзаменационного балла.</span></div>
+</section>
+
+<section class="view" id="view-resources">
+<div class="page-header"><p class="eyebrow">Самое важное — под рукой</p><h1>Твоя полка с материалами</h1><p>Сохрани короткие памятки и повторяй правила даже без интернета.</p></div>
+<div class="resource-grid">
+<article class="resource-card"><div class="topic-icon sage">Ў</div><h2>У или ў?</h2><p>Короткая памятка о неслоговом «ў» с примерами и важными исключениями.</p><button class="btn btn-light" onclick="downloadResource('spelling')"><svg class="icon"><use href="#i-download"/></svg> Скачать · TXT</button></article>
+<article class="resource-card"><div class="topic-icon lilac">Аа</div><h2>Части речи</h2><p>Вопросы, значения и примеры: вспоминаем существительное, прилагательное и глагол.</p><button class="btn btn-light" onclick="downloadResource('morphology')"><svg class="icon"><use href="#i-download"/></svg> Скачать · TXT</button></article>
+<article class="resource-card"><div class="topic-icon peach"><svg class="icon"><use href="#i-calendar"/></svg></div><h2>План на неделю</h2><p>Простой шаблон: от первого знакомства с темой до повторения и самопроверки.</p><button class="btn btn-light" onclick="downloadResource('plan')"><svg class="icon"><use href="#i-download"/></svg> Скачать · TXT</button></article>
+</div>
+<div class="info-note"><svg class="icon"><use href="#i-book"/></svg><span>Актуальные спецификации, структуру экзамена и официальные демонстрационные варианты проверяй на <a href="https://rikc.by/" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">сайте РИКЗ ↗</a>.</span></div>
+</section>
+
+<footer class="footer">
+<div class="footer-left"><span class="footer-brand">мова.</span><span>© <span id="year"></span> Учись в своём ритме.</span></div>
+<div class="footer-right"><svg class="icon"><use href="#i-leaf"/></svg> З любоўю да беларускай мовы</div>
+</footer>
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop">
+<section class="modal" role="dialog" aria-modal="true" aria-label="Учебное окно" id="modal">
+<button class="modal-close" onclick="closeModal()" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button>
+<div id="modal-content"></div>
+</section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const icon=name=>`<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+const today=new Date().toLocaleDateString('en-CA');
+let state={name:'',completed:[],answered:0,visits:[],tasks:{},lastTaskDate:today};
+try{const saved=JSON.parse(localStorage.getItem('mova-study-v1'));if(saved&&typeof saved==='object')state={...state,...saved};}catch(e){}
+if(!Array.isArray(state.completed))state.completed=[];
+if(!Array.isArray(state.visits))state.visits=[];
+if(!state.tasks||typeof state.tasks!=='object'||state.lastTaskDate!==today){state.tasks={};state.lastTaskDate=today;}
+if(!state.visits.includes(today))state.visits.push(today);
+state.answered=Number(state.answered)||0;
+function save(){try{localStorage.setItem('mova-study-v1',JSON.stringify(state));}catch(e){}}
+save();
+
+const topics=[
+{id:'spelling',title:'Орфография',description:'Аканье, яканье и та самая буква «ў».',count:'3 правила',symbol:'Ў',color:'sage',time:'5 минут',body:`<p>Белорусская орфография во многом передаёт звучание слова. Начнём с трёх узнаваемых правил.</p><h3>Неслоговое «ў»</h3><p>Обычно после гласной перед согласной или в конце слова пишется <b>ў</b>. В начале предложения пишется <b>У</b>. Есть особые случаи и исключения — например, слово <b>траур</b>.</p><div class="example" lang="be">трава → траўка · праўда · ён чытаў<br>У школе — была ў школе.</div><h3>Аканье</h3><p>В исконных словах на месте безударного <b>о</b> обычно пишется <b>а</b>.</p><div class="example" lang="be">во́ды → вада́ · го́рад → гарады́</div><h3>Яканье</h3><p>В первом слоге перед ударением на месте <b>е, ё</b> в типичных случаях пишется <b>я</b>.</p><div class="example" lang="be">ле́с → лясы́ · зе́лень → зялёны</div><p>Это базовые ориентиры. В заимствованных словах и отдельных морфемах действуют дополнительные правила.</p>`},
+{id:'phonetics',title:'Фонетика и орфоэпия',description:'Звуки, буквы и правильное произношение.',count:'3 понятия',symbol:'[а]',color:'peach',time:'4 минуты',body:`<p>Буквы мы пишем и видим, звуки — произносим и слышим. Количество букв и звуков не всегда совпадает.</p><h3>Гласные и согласные</h3><p>Гласные образуют слоги. Согласные могут быть звонкими и глухими, твёрдыми и мягкими.</p><div class="example" lang="be">мова — 2 склады: мо-ва.<br>школа — 2 склады: шко-ла.</div><h3>Ударение</h3><p>Ударный слог произносится с большей силой. В белорусском языке ударение разноместное: его нужно запоминать вместе со словом.</p><div class="example" lang="be">мо́ва · вада́ · малако́</div><h3>Неслоговое «ў»</h3><p>Буква <b>ў</b> обозначает согласный звук и не образует слога.</p><div class="example" lang="be">воўк — адзін склад.</div>`},
+{id:'morphology',title:'Морфология',description:'Части речи — каждая на своём месте.',count:'3 части речи',symbol:'Аа',color:'lilac',time:'5 минут',body:`<p>Морфология изучает части речи, их формы и грамматические признаки.</p><h3>Назоўнік — существительное</h3><p>Обозначает предмет и отвечает на вопросы <b>хто? што?</b> Имеет род, изменяется по числам и падежам.</p><div class="example" lang="be">Хто? Вучань. Што? Кніга.</div><h3>Прыметнік — прилагательное</h3><p>Обозначает признак предмета и отвечает на вопросы <b>які? якая? якое? якія?</b> Согласуется с существительным.</p><div class="example" lang="be">цікавая кніга · цёплы дзень · сіняе неба</div><h3>Дзеяслоў — глагол</h3><p>Обозначает действие или состояние: <b>што рабіць? што зрабіць?</b></p><div class="example" lang="be">чытаць · думаць · напісаць</div>`},
+{id:'syntax',title:'Синтаксис и пунктуация',description:'Словосочетания, предложения и запятые.',count:'3 правила',symbol:', ;',color:'blue',time:'5 минут',body:`<p>Синтаксис изучает связи слов и устройство предложений. Пунктуация помогает передать эти связи на письме.</p><h3>Грамматическая основа</h3><p>Подлежащее называет то, о чём говорится в предложении. Сказуемое сообщает о действии или признаке подлежащего.</p><div class="example" lang="be"><b>Вучань чытае</b> кнігу.<br>Вучань — дзейнік, чытае — выказнік.</div><h3>Обращение</h3><p>Обращение называет того, к кому адресована речь, и выделяется запятыми.</p><div class="example" lang="be"><b>Мама,</b> я ўжо дома.</div><h3>Управление: дзякаваць каму?</h3><p>После глагола <b>дзякаваць</b> употребляется дательный падеж.</p><div class="example" lang="be">Дзякую <b>вам</b> за дапамогу.<br>Дзякуем <b>настаўніку</b>.</div>`},
+{id:'lexicon',title:'Лексика и фразеология',description:'Значения слов, синонимы и устойчивые выражения.',count:'3 понятия',symbol:'« »',color:'peach',time:'4 минуты',body:`<p>Лексика — это словарный состав языка. Важно понимать не только перевод слова, но и его значение в контексте.</p><h3>Синонимы</h3><p>Слова одной части речи с близким значением.</p><div class="example" lang="be">прыгожы — цудоўны</div><h3>Антонимы</h3><p>Слова с противоположным значением.</p><div class="example" lang="be">высокі — нізкі · дзень — ноч</div><h3>Фразеологизмы</h3><p>Устойчивые сочетания, значение которых нельзя свести к буквальному значению каждого слова.</p><div class="example" lang="be">Біць лынды — гультаяваць, нічога не рабіць.</div><p>В заданиях всегда читай предложение целиком: контекст помогает выбрать точное значение.</p>`},
+{id:'wordbuilding',title:'Состав слова',description:'Корень, приставка, суффикс и окончание.',count:'4 морфемы',symbol:'∩',color:'sage',time:'4 минуты',body:`<p>Морфема — наименьшая значимая часть слова. Чтобы разобрать слово, сначала измени его форму, затем подбери родственные слова.</p><h3>Окончание — канчатак</h3><p>Изменяемая часть слова. Служит для связи слов в предложении.</p><div class="example" lang="be">кніг-а · кніг-і · кніг-у</div><h3>Корень — корань</h3><p>Общая значимая часть родственных слов.</p><div class="example" lang="be">лес · лясны · ляснік<br>У корані чаргуюцца е / я.</div><h3>Приставка и суффикс</h3><p>Приставка стоит перед корнем, суффикс — после него. Они помогают образовывать новые слова.</p><div class="example" lang="be">пісаць → <b>на</b>пісаць<br>лес → ляс<b>нік</b></div>`}
+];
+
+const questions={
+spelling:[
+{q:'У якім слове трэба пісаць літару «ў»?',a:['тра_ка','_рок','_ніверсітэт','_менне'],correct:0,ex:'Правільна: траўка. Пасля галоснай перад зычнай пішацца нескладовае «ў».'},
+{q:'Выберыце правільна напісанае слова.',a:['вода','вада','вёда','водда'],correct:1,ex:'Правільна: вада. Не пад націскам у гэтым слове пішацца «а»: воды — вада.'},
+{q:'Якая форма слова «лес» напісана правільна?',a:['лесы','лісы','лясы','лёсы'],correct:2,ex:'Лес — лясы. У першым складзе перад націскам замест «е» пішацца «я». «Лісы» і «лёсы» — іншыя словы.'},
+{q:'Выберыце правільны варыянт.',a:['быў у школе','быў ў школе','быу у школе','быу ў школе'],correct:0,ex:'Правільна: быў у школе. У слове «быў» пасля галоснай пішацца «ў», а пасля зычнага «ў» наступнае слова пачынаецца з «у».'},
+{q:'Як правільна напісаць слова?',a:['малоко','молоко','малако','молако'],correct:2,ex:'Правільна: малако. У абодвух ненаціскных складах пішацца «а».'}
+],
+grammar:[
+{q:'Якое слова з’яўляецца назоўнікам?',a:['чытаць','зялёны','кніга','хутка'],correct:2,ex:'Кніга — назоўнік: абазначае прадмет і адказвае на пытанне «што?».'},
+{q:'Якое слова з’яўляецца прыметнікам?',a:['прыгожы','прыгажосць','прыгожа','упрыгожыць'],correct:0,ex:'Прыгожы — прыметнік: абазначае прымету прадмета і адказвае на пытанне «які?».'},
+{q:'Выберыце правільнае спалучэнне.',a:['дзякую вас','дзякую вам','дзякую вамі','дзякую вы'],correct:1,ex:'У беларускай мове дзякуюць каму? — вам. Ужываецца давальны склон.'},
+{q:'Знайдзіце дзейнік у сказе: «Вучань чытае кнігу».',a:['чытае','кнігу','вучань','чытае кнігу'],correct:2,ex:'Дзейнік — вучань. Ён адказвае на пытанне «хто?» і называе таго, хто выконвае дзеянне.'},
+{q:'У якім сказе правільна выдзелены зваротак?',a:['Мама я ўжо дома.','Мама, я ўжо дома.','Мама я, ўжо дома.','Мама я ўжо, дома.'],correct:1,ex:'Зваротак «мама» стаіць у пачатку сказа і аддзяляецца коскай.'}
+]};
+questions.mixed=[questions.spelling[0],questions.grammar[0],questions.spelling[2],questions.grammar[2],questions.grammar[4]];
+let currentFilter='all',quiz=null,lastFocus=null,toastTimer;
+
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function renderTopics(){
+const card=t=>{
+const done=state.completed.includes(t.id);
+return `<button class="topic-card" onclick="openLesson('${t.id}')" aria-label="${t.title}${done?', пройдено':''}"><div class="topic-top"><span class="topic-icon ${t.color}">${t.symbol}</span><span class="topic-count">${t.count}</span></div><h3>${t.title}</h3><p>${t.description}</p><div class="topic-bottom"><span class="topic-state ${done?'done':''}">${done?'✓ Изучено · повторить':'Начать изучение'}</span><span class="arrow-circle">${icon('arrow')}</span></div><div class="mini-progress"><span style="width:${done?100:0}%"></span></div></button>`;
+};
+$('home-topics').innerHTML=topics.slice(0,4).map(card).join('');
+const filtered=topics.filter(t=>currentFilter==='all'||(currentFilter==='done'?state.completed.includes(t.id):!state.completed.includes(t.id)));
+$('all-topics').innerHTML=filtered.length?filtered.map(card).join(''):'<div class="empty-state">Здесь пока пусто. '+(currentFilter==='done'?'Открой любую тему и отметь её изученной.':'Все темы изучены — самое время повторить!')+'</div>';
+}
+function updateUI(){
+const n=topics.filter(t=>state.completed.includes(t.id)).length,p=Math.round(n/topics.length*100);
+$('progress-percent').textContent=p+'%';
+$('ring-value').style.strokeDashoffset=414.69*(1-p/100);
+$('topics-stat').textContent=n+' / '+topics.length;
+$('answers-stat').textContent=state.answered;
+const name=typeof state.name==='string'?state.name:'';
+$('greeting').textContent=name?'Прывітанне, '+name+'! ☀️':'Прывітанне! ☀️';
+$('profile-name').textContent=name||'Гость';
+$('avatar').textContent=(name||'Г').charAt(0).toUpperCase();
+for(let i=0;i<3;i++)$('task-'+i).checked=!!state.tasks[i];
+if(state.answered||n)$('streak-label').textContent='Ты уже молодец!';
+renderTopics();
+}
+function navigate(view){
+if(!['overview','topics','practice','resources'].includes(view))view='overview';
+document.querySelectorAll('.view').forEach(el=>el.classList.toggle('active',el.id==='view-'+view));
+document.querySelectorAll('.nav-link').forEach(el=>{el.classList.toggle('active',el.dataset.view===view);if(el.dataset.view===view)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
+if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);
+window.scrollTo({top:0,behavior:'smooth'});
+}
+function setFilter(f){currentFilter=f;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===f));renderTopics();}
+function saveTask(n,checked){state.tasks[n]=checked;save();if(checked)toast('Ещё один маленький шаг. Так держать!');}
+function toast(text){$('toast').textContent=text;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3200);}
+function openModal(content,label){
+if(!$('modal-backdrop').classList.contains('open'))lastFocus=document.activeElement;
+$('modal-content').innerHTML=content;
+$('modal').setAttribute('aria-label',label||'Учебное окно');
+$('modal-backdrop').classList.add('open');document.body.style.overflow='hidden';$('modal').scrollTop=0;
+setTimeout(()=>{const target=$('modal-content').querySelector('input,button');(target||$('modal').querySelector('button')).focus();},50);
+}
+function closeModal(){
+if(quiz&&!quiz.finished&&quiz.index>0&&!confirm('Завершить практику? Уже решённые задания сохранены.'))return;
+$('modal-backdrop').classList.remove('open');document.body.style.overflow='';quiz=null;if(lastFocus&&lastFocus.isConnected)lastFocus.focus();
+}
+function openProfile(){openModal(`<p class="eyebrow">Будем знакомы</p><h2>Как тебя зовут?</h2><p class="lead">Пусть подготовка станет чуть более личной. Имя и прогресс хранятся только в этом браузере.</p><form onsubmit="saveProfile(event)"><label class="field-label" for="name-input">Твоё имя</label><input class="text-input" id="name-input" autocomplete="given-name" maxlength="24" placeholder="Например, Саша" value="${escapeHTML(state.name||'')}"><button class="btn btn-primary" type="submit">Сохранить ${icon('check')}</button></form>`,'Настройки профиля');}
+function saveProfile(e){e.preventDefault();state.name=$('name-input').value.trim();save();updateUI();closeModal();toast('Готово! Рады знакомству.');}
+function openLesson(id){
+const t=topics.find(x=>x.id===id);if(!t)return;
+quiz=null;
+openModal(`<p class="eyebrow">${t.time} · Краткий конспект</p><h2>${t.title}</h2><div class="lesson-content">${t.body}</div><div class="lesson-actions"><button class="btn btn-primary" onclick="completeLesson('${id}')">${state.completed.includes(id)?'Повторено':'Отметить изученным'} ${icon('check')}</button><button class="btn btn-light" onclick="startQuiz('${id==='spelling'?'spelling':id==='morphology'||id==='syntax'?'grammar':'mixed'}')">Закрепить на практике ${icon('arrow')}</button></div>`,t.title);
+}
+function completeLesson(id){if(!state.completed.includes(id))state.completed.push(id);state.tasks[0]=true;save();updateUI();closeModal();toast('Тема изучена. Отличный шаг вперёд!');}
+function startQuiz(type){
+quiz={type,items:questions[type]||questions.mixed,index:0,score:0,selected:null,finished:false};
+renderQuestion();
+}
+function renderQuestion(){
+const q=quiz.items[quiz.index];
+openModal(`<div class="quiz-top"><span>ПРАКТИКА · ${quiz.type==='spelling'?'ОРФОГРАФИЯ':quiz.type==='grammar'?'ГРАММАТИКА':'СМЕШАННАЯ'}</span><span>${quiz.index+1} из ${quiz.items.length}</span></div><div class="quiz-track"><span style="width:${quiz.index/quiz.items.length*100}%"></span></div><h2 class="quiz-question" lang="be">${q.q}</h2><div class="answers" lang="be">${q.a.map((a,i)=>`<button class="answer" data-answer="${i}" onclick="selectAnswer(${i})"><span class="answer-letter">${['А','Б','В','Г'][i]}</span>${escapeHTML(a)}</button>`).join('')}</div><div id="quiz-feedback" aria-live="polite"></div><div class="quiz-actions"><small>Не торопись. Здесь можно ошибаться.</small><button class="btn btn-light" onclick="skipQuestion()">Пропустить ${icon('arrow')}</button></div>`,'Тренировочное задание');
+}
+function selectAnswer(index){
+if(!quiz||quiz.selected!==null)return;
+quiz.selected=index;const q=quiz.items[quiz.index],correct=index===q.correct;
+if(correct)quiz.score++;
+state.answered++;if(state.answered>=5)state.tasks[1]=true;save();updateUI();
+document.querySelectorAll('.answer').forEach((el,i)=>{el.disabled=true;if(i===q.correct)el.classList.add('correct');else if(i===index)el.classList.add('wrong');});
+$('quiz-feedback').innerHTML=`<div class="feedback" lang="be"><strong>${correct?'Выдатна! Усё правільна.':'Амаль! Разбяромся разам.'}</strong><br>${q.ex}</div>`;
+document.querySelector('.quiz-actions').innerHTML=`<small>${correct?'Так держать!':'Ошибки — тоже часть обучения.'}</small><button class="btn btn-primary" id="next-question" onclick="nextQuestion()">${quiz.index===quiz.items.length-1?'К результату':'Дальше'} ${icon('arrow')}</button>`;
+$('next-question').focus({preventScroll:true});
+}
+function skipQuestion(){if(!quiz)return;nextQuestion();}
+function nextQuestion(){
+if(!quiz)return;
+if(quiz.index<quiz.items.length-1){quiz.index++;quiz.selected=null;renderQuestion();}
+else finishQuiz();
+}
+function finishQuiz(){
+quiz.finished=true;
+const n=quiz.score,total=quiz.items.length,type=quiz.type;
+const title=n===total?'Выдатная праца!':n>=3?'Хорошая работа!':'Начало положено!';
+openModal(`<div class="result"><div class="result-symbol">${n===total?'✦':'🌱'}</div><p class="eyebrow">Практика завершена</p><h2>${title}</h2><div class="result-score">${n} <span style="font-size:23px;color:#9ba58f;letter-spacing:0">/ ${total}</span></div><p>правильных ответов</p><p>${n===total?'Все ответы верны. Закрепляй результат регулярной практикой.':'Повтори правила и попробуй ещё раз. С каждым подходом будет легче.'}</p><button class="btn btn-primary" onclick="startQuiz('${type}')">Попробовать ещё ${icon('arrow')}</button><button class="btn btn-light" onclick="closeModal();navigate('topics')">Перейти к темам</button></div>`,'Результаты практики');
+}
+function downloadResource(type){
+const texts={
+spelling:`МОВА. ПАМЯТКА «У ИЛИ Ў?»\n\nВ типичных случаях после гласной перед согласной или в конце слова пишется ў:\nтраўка, праўда, чытаў.\n\nПосле согласной пишется у:\nбыў у школе.\n\nВ начале предложения пишется У:\nУ школе пачаўся ўрок.\n\nПомни об особых случаях и исключениях, например: траур.\nЭта краткая памятка не заменяет полного свода правил.\n\nПрактика: тра_ка, _рок, пра_да.\nОтветы: траўка, урок, праўда.\n`,
+morphology:`МОВА. ЧАСТИ РЕЧИ\n\nНАЗОЎНІК — существительное.\nКто? Что? / Хто? Што?\nОбозначает предмет: вучань, кніга, школа.\n\nПРЫМЕТНІК — прилагательное.\nКакой? / Які? Якая? Якое? Якія?\nОбозначает признак: цёплы, цікавая, сіняе.\n\nДЗЕЯСЛОЎ — глагол.\nЧто делать? Что сделать? / Што рабіць? Што зрабіць?\nОбозначает действие или состояние: чытаць, думаць, напісаць.\n\nПроверь себя: назови части речи в сочетании «Вучань чытае цікавую кнігу».\nОтвет: существительное, глагол, прилагательное, существительное.\n`,
+plan:`МОВА. МОЯ НЕДЕЛЯ ПОДГОТОВКИ\n\nНеделя: __________\nГлавная тема: __________\n\nПонедельник — прочитать конспект, выписать 3 примера.\nВторник — решить 5 заданий по теме.\nСреда — разобрать ошибки, объяснить правило своими словами.\nЧетверг — повторить прошлую тему.\nПятница — решить смешанную подборку заданий.\nСуббота — выписать трудные слова и проверить себя.\nВоскресенье — короткое повторение и отдых.\n\nЧто получилось: ____________________\nЧто повторить: ____________________\nМаленькая победа недели: ____________________\n\n15 минут регулярно лучше, чем редкий учебный марафон.\n`
+};
+const blob=new Blob(['\uFEFF'+texts[type]],{type:'text/plain;charset=utf-8'});
+const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='mova-'+type+'.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Памятка готова — сохрани её для повторения.');
+}
+function renderWeek(){
+const now=new Date(),day=(now.getDay()+6)%7,monday=new Date(now);monday.setDate(now.getDate()-day);
+$('week').innerHTML=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map((name,i)=>{
+const date=new Date(monday);date.setDate(monday.getDate()+i);
+const key=date.toLocaleDateString('en-CA'),visited=state.visits.includes(key);
+return `<div class="day ${i===day?'today':visited?'completed':''}">${name}<span>${i!==day&&visited?'✓':date.getDate()}</span></div>`;
+}).join('');
+}
+$('modal-backdrop').addEventListener('click',e=>{if(e.target===$('modal-backdrop'))closeModal();});
+document.addEventListener('keydown',e=>{
+if(!$('modal-backdrop').classList.contains('open'))return;
+if(e.key==='Escape')closeModal();
+if(e.key==='Tab'){
+const focusable=[...$('modal').querySelectorAll('button:not(:disabled),input,a[href]')].filter(el=>el.offsetParent!==null);
+const first=focusable[0],last=focusable[focusable.length-1];
+if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+}
+});
+window.addEventListener('hashchange',()=>navigate(location.hash.slice(1)));
+$('year').textContent=new Date().getFullYear();
+renderWeek();updateUI();
+navigate(location.hash.slice(1)||'overview');
+</script>
+</body>
+</html>
